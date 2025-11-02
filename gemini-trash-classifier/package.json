@@ -6,17 +6,34 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "start": "node server.js"
   },
   "dependencies": {
-    "react-dom": "^19.2.0",
+    "@google/genai": "^1.28.0",
+    "cors": "^2.8.5",
+    "dgram": "^1.0.1",
+    "express": "^5.1.0",
     "react": "^19.2.0",
-    "@google/genai": "^1.28.0"
+    "react-dom": "^19.2.0"
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
     "@vitejs/plugin-react": "^5.0.0",
     "typescript": "~5.8.2",
     "vite": "^6.2.0"
-  }
+  },
+  "description": "��#\u0000 \u0000t\u0000r\u0000a\u0000s\u0000h\u00002\u0000\r\u0000 \u0000#\u0000 \u0000t\u0000r\u0000a\u0000s\u0000h\u00002\u0000\r\u0000 \u0000#\u0000 \u0000t\u0000r\u0000a\u0000s\u0000h\u00002\u0000\r\u0000 \u0000",
+  "main": "server.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rlawlsah-09/trash2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rlawlsah-09/trash2/issues"
+  },
+  "homepage": "https://github.com/rlawlsah-09/trash2#readme"
 }
